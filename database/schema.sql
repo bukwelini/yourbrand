@@ -1,0 +1,2 @@
+-- The canonical schema is maintained by Alembic.
+-- Apply it from the backend directory with: alembic upgrade head
